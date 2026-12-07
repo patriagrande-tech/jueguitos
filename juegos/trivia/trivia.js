@@ -1,4 +1,4 @@
-import { h, leer, guardar } from '../../js/ui.js';
+import { h, leer, guardar, mostrarEn } from '../../js/ui.js';
 import { CATEGORIAS } from './categorias.js';
 import {
   NIVELES, PUNTOS_ROBO, crearPartida, sacarPregunta, responder, siguiente,
@@ -26,12 +26,7 @@ export function montar(raiz) {
 
   function mostrar(...elementos) {
     pararReloj();
-    raiz.replaceChildren(...elementos.filter(Boolean));
-    window.scrollTo(0, 0);
-    // Lleva el foco al título nuevo para lectores de pantalla.
-    const titulo = raiz.querySelector('[data-foco]');
-    titulo?.setAttribute('tabindex', '-1');
-    titulo?.focus({ preventScroll: true });
+    mostrarEn(raiz, ...elementos);
   }
 
   function avanzar(accion) {

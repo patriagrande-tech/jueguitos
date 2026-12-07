@@ -1,38 +1,12 @@
-.trivia { display: flex; flex-direction: column; gap: 1.25rem; flex: 1; }
-.trivia form { display: grid; gap: 1.5rem; }
-.trivia fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: .625rem; }
-.trivia legend { padding: 0; margin-bottom: .625rem; font-weight: 800; }
-
 .trivia .nombres { display: grid; gap: .5rem; }
 .trivia .nombre { display: flex; gap: .5rem; }
-.trivia .nombre input {
-  flex: 1; min-width: 0; min-height: 3rem; padding: .5rem .875rem; border: 0;
-  border-radius: var(--radio); background: var(--carta); color: var(--tinta);
-}
-.trivia .nombre input::placeholder { color: var(--tinta-suave); opacity: 1; }
+.trivia .nombre input { flex: 1; }
 .trivia .quitar { width: 3rem; border: 0; border-radius: var(--radio); background: var(--pano-oscuro); font-size: 1.25rem; }
 
-.trivia .fichas { display: flex; flex-wrap: wrap; gap: .5rem; }
-.trivia .ficha { position: relative; }
-.trivia .ficha input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
-.trivia .ficha span {
-  display: flex; align-items: center; min-height: 2.75rem; padding: .375rem 1rem;
-  border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
-}
-.trivia .ficha input:checked + span { background: var(--claro); color: var(--tinta); font-weight: 600; }
-.trivia .ficha input:focus-visible + span { outline: 3px solid var(--ficha); outline-offset: 3px; }
 .trivia .aviso { color: var(--ficha); font-weight: 600; }
 .trivia .aviso:empty { display: none; }
 
 .trivia .barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
-.trivia .tanteador { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .5rem; }
-.trivia .tanteador li {
-  display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; min-width: 0;
-  padding: .5rem .875rem; border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
-}
-.trivia .tanteador li.activo { background: var(--ficha); color: var(--tinta); }
-.trivia .tanteador .quien { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.trivia .tanteador b { font-size: 1.375rem; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 .trivia .niveles { display: grid; gap: .75rem; }
 .trivia .nivel {
@@ -67,4 +41,3 @@
 .trivia .podio strong { overflow-wrap: anywhere; }
 .trivia .podio small { grid-column: 1; color: var(--tinta-suave); }
 .trivia .podio b { grid-column: 2; grid-row: 1 / span 2; font-size: 2rem; font-weight: 800; }
-.trivia .acciones { display: grid; gap: .75rem; }

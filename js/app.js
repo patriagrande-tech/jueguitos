@@ -9,7 +9,7 @@ function inicio() {
   document.title = 'Jueguitos';
   app.replaceChildren(
     h('h1', {}, 'Jueguitos'),
-    h('p', { class: 'suave' }, 'Para jugar de a varios con un solo celular.'),
+    h('p', { class: 'suave' }, 'Para compartir un solo celular.'),
     h('nav', { class: 'mesa', 'aria-label': 'Juegos' }, JUEGOS.map((j) =>
       h('a', { class: 'juego', href: `#/${j.id}` },
         h('img', { src: j.imagen, alt: '' }),
@@ -29,7 +29,7 @@ async function navegar() {
   try {
     const modulo = await juego.cargar();
     if (esta !== visita) return;
-    const contenedor = h('div', { class: juego.id });
+    const contenedor = h('div', { class: `pantalla ${juego.id}` });
     app.replaceChildren(contenedor);
     limpiar = modulo.montar(contenedor);
   } catch (error) {

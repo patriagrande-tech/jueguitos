@@ -1,0 +1,48 @@
+{
+  "intro": [
+    "Hotel Miramonte, sierras de Córdoba. Una tormenta desbordó el arroyo a las 20:00 y cortó el único camino: desde entonces nadie entró ni salió.",
+    "A las 22:45, la violinista Elena Brandt subió a su habitación y encontró el estuche vacío. Faltaba La Paloma, un violín de 1790.",
+    "Entre las 21:40 y las 22:00 el hotel estuvo a oscuras. Todos dan por hecho que fue en ese momento. La policía llega recién cuando baje el agua. Mientras tanto, están ustedes."
+  ],
+  "sospechosos": [
+    { "id": "bruno", "nombre": "Bruno Achával", "quien": "Dueño del hotel" },
+    { "id": "carla", "nombre": "Carla Nieto", "quien": "Pianista de Elena" },
+    { "id": "ines", "nombre": "Inés Roldán", "quien": "Lutier, vino a revisar el violín" },
+    { "id": "lamas", "nombre": "Óscar Lamas", "quien": "Médico y coleccionista" },
+    { "id": "teo", "nombre": "Teo Ferreyra", "quien": "Conserje de la noche" }
+  ],
+  "pistas": [
+    { "id": "habitacion", "nombre": "Habitación 12", "tipo": "lugar", "texto": ["La ventana está trabada por dentro y el piso, seco. La puerta no tiene marcas. La cerradura es electrónica, con tarjeta.", "El estuche quedó abierto sobre la cama. En el escritorio hay partituras y una carpeta de la agencia que organiza las giras de Elena."] },
+    { "id": "elena", "nombre": "Elena Brandt", "tipo": "persona", "texto": ["«Cerré a las nueve y bajé a cenar. No me levanté de la mesa hasta las 22:45.»", "«Cuando volvió la luz, Bruno se sentó conmigo a pedirme disculpas. Me habló de sus deudas hasta las 22:25, sin respirar. Rosa nos sirvió el postre y se quedó atendiendo el comedor. Los demás iban y venían.»", "«¿El seguro? Lo cobraría yo, pero no hay plata que reemplace ese violín.»"] },
+    { "id": "rosa", "nombre": "Rosa, la mucama", "tipo": "persona", "texto": ["«Entré a la 12 a las 21:30 para abrir la cama. El violín estaba ahí, lo vi.»", "«Después colgué la tarjeta de servicio en el gancho del pasillo, al lado de la cocina, y fui a ayudar al comedor. La tarjeta abre todas las habitaciones. Sí, cualquiera que pase la puede agarrar. Desde la cocina el gancho no se ve.»"] },
+    { "id": "cerradura", "nombre": "Registro de la cerradura", "tipo": "lugar", "requiere": ["habitacion"], "texto": ["La cerradura guarda cada apertura, con reloj y batería propios. Hoy, desde la cena:", "21:00, tarjeta de Elena. 21:30, tarjeta de servicio. 22:12, tarjeta de servicio. 22:45, tarjeta de Elena.", "Una nota del fabricante aclara que el motor del pestillo usa la corriente del hotel: sin luz, la puerta no abre con ninguna tarjeta."] },
+    { "id": "marta", "nombre": "Marta, la cocinera", "tipo": "persona", "texto": ["«Yo no me moví de la cocina. Y soy muy de mirar el reloj de la pared, por el horno.»", "«Inés vino a pedir un té al ratito de volver la luz. Eran las 21:45. Charlamos acá hasta las 21:58.»", "«Carla vino por hielo a las 22:10 y se quedó hasta las 22:20. Estaba agitada, pobre. Por la tormenta, me dijo.»"] },
+    { "id": "cocina", "nombre": "La cocina", "tipo": "lugar", "requiere": ["marta"], "texto": ["Hornallas limpias, una taza de té usada, la hielera a medio llenar.", "Arriba del horno hay un viejo reloj eléctrico, enchufado a la pared. No lleva pilas. Nadie lo tocó en toda la noche."] },
+    { "id": "carla", "nombre": "Carla Nieto", "tipo": "persona", "texto": ["«Durante el apagón estuve en el comedor, con todos. Después fui a buscar hielo. Pregúntenle a Marta: miré el reloj y eran las 22:10.»", "«Toco con Elena hace once años. En marzo tenemos la gira por Europa. ¿Por qué le haría algo así?»"] },
+    { "id": "lamas", "nombre": "Óscar Lamas", "tipo": "persona", "texto": ["«Le ofrecí una fortuna por La Paloma y me dijo que no. Me dolió, pero soy coleccionista, no ladrón.»", "«Cuando volvió la luz llamé a mi hija desde mi habitación. Hablamos un buen rato. El conserje se metía en la línea a cada momento para avisar que se podía cortar.»"] },
+    { "id": "central", "nombre": "La central telefónica", "tipo": "lugar", "requiere": ["lamas"], "texto": ["Es una reliquia de clavijas en el mostrador de recepción. Para que una llamada siga, alguien tiene que estar ahí sosteniendo la conexión.", "Según la compañía telefónica, hubo una sola llamada: desde la habitación 7, de 22:04 a 22:21. La hija de Lamas confirma que habló con su padre todo el tiempo y que Teo interrumpió cada dos o tres minutos."] },
+    { "id": "ines", "nombre": "Inés Roldán", "tipo": "persona", "texto": ["«Esta tarde revisé el violín. Es auténtico y está impecable.»", "«Después del apagón fui a tomar un té con Marta. No uso reloj, no sé a qué hora. Luego me quedé leyendo, sola.»", "«Un violín así no se puede guardar en cualquier lado. La humedad lo arruina. Quien lo tenga, si sabe algo de música, lo puso en un lugar seco y de madera.»"] },
+    { "id": "bruno", "nombre": "Bruno Achával", "tipo": "persona", "texto": ["«Sí, debo plata. Medio pueblo lo sabe. Pero un robo me hunde el hotel.»", "«En el apagón busqué velas. Cuando volvió la luz me senté con Elena. Cambié las cerraduras hace un mes y ya ven para lo que sirvieron.»"] },
+    { "id": "teo", "nombre": "Teo Ferreyra", "tipo": "persona", "texto": ["«La luz se cortó a las 21:40. Fui al galpón, cambié el fusible y volvió a las 22:00 en punto. Lo anoté en el libro, con mi reloj pulsera.»", "«Llegué empapado al mostrador y ahí me quedé. El doctor Lamas pidió una llamada enseguida.»"] },
+    { "id": "salon", "nombre": "El salón de música", "tipo": "lugar", "texto": ["Sillones, una chimenea apagada y un piano de cola con la tapa baja. El salón queda al pie de la escalera que va a las habitaciones.", "Una huésped se queja: «Esta tarde sonaba hermoso. Hace un rato quise tocar algo y los graves suenan apagados, como con una manta encima»."] },
+    { "id": "carpeta", "nombre": "La carpeta de la agencia", "tipo": "lugar", "requiere": ["habitacion"], "texto": ["Hay una carta de hace tres días: «Estimada Elena: confirmamos al nuevo pianista para la gira de marzo. Como pidió, se lo comunicará usted misma a la señora Nieto». El sobre ya estaba abierto y alguien dobló la carta al revés. Elena jura que ella no fue.", "Abajo, el contrato: «La gira se realiza con el violín La Paloma. Si el instrumento no está disponible, queda cancelada»."] }
+  ],
+  "ayudas": [
+    "Antes de mirar quién tiene coartada, averigüen a qué hora se abrió la puerta. El apagón puede estar distrayéndolos.",
+    "Marta dice que Inés llegó cuando ya había vuelto la luz. Comparen la hora que da ella con la hora que anotó Teo."
+  ],
+  "preguntas": [
+    { "texto": "¿Quién se llevó el violín?", "opciones": ["Carla Nieto", "Bruno Achával", "Inés Roldán", "Óscar Lamas", "Teo Ferreyra"] },
+    { "texto": "¿Cuándo entró a la habitación?", "opciones": ["Después del apagón", "Antes del apagón", "Durante el apagón"] },
+    { "texto": "¿Dónde está el violín?", "opciones": ["Dentro del piano", "En el galpón", "En la despensa de la cocina", "En la habitación 7"] },
+    { "texto": "¿Por qué lo hizo?", "opciones": ["Para que se cancelara la gira", "Para cobrar el seguro", "Para sumarlo a una colección", "Para pagar deudas"] }
+  ],
+  "solucion": [
+    "Fue Carla. Esa tarde leyó la carta de la agencia: después de once años, Elena la reemplazaba para la gira. Sin La Paloma, no había gira para nadie.",
+    "No pudo ser durante el apagón, porque sin luz la puerta no abre. El registro muestra la tarjeta de servicio a las 22:12, ya con luz.",
+    "La clave es el reloj de la cocina. Es eléctrico: se detuvo a las 21:40 y arrancó de nuevo a las 22:00, así que quedó veinte minutos atrasado. Por eso Marta cree que Inés llegó a las 21:45, aunque la luz ya había vuelto.",
+    "Con la hora corregida, Inés estuvo en la cocina de 22:05 a 22:18 y queda libre, igual que Marta. Carla, en cambio, no llegó a las 22:10 sino a las 22:30. Su coartada no cubre las 22:12.",
+    "Los demás tampoco pudieron: Bruno y Rosa estaban en el comedor con Elena, Lamas hablaba por teléfono y Teo sostenía la llamada desde el mostrador.",
+    "Carla bajó la escalera y escondió el violín en el lugar que mejor conocía, seco y de madera: el piano de cola. Por eso los graves sonaban apagados."
+  ]
+}

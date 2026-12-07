@@ -1,0 +1,21 @@
+.caso .casos, .caso .grupo, .caso .pistas { display: grid; gap: .75rem; }
+.caso .caso-carta { display: grid; gap: .375rem; padding: 1.125rem; text-align: left; border: 0; border-radius: var(--radio); background: var(--carta); color: var(--tinta); box-shadow: 0 5px 0 var(--pano-oscuro); }
+.caso .caso-carta strong { font-size: 1.375rem; line-height: 1.2; }
+.caso .caso-carta span { color: var(--tinta-suave); }
+.caso .caso-carta small { font-size: 1rem; font-weight: 600; color: var(--bien); }
+.caso .papel { display: grid; gap: .875rem; padding: 1.25rem 1.125rem; border-radius: var(--radio); background: var(--carta); color: var(--tinta); }
+.caso .nueva { font-weight: 600; color: var(--ficha); }
+.caso .sospechosos { list-style: none; margin: 0; padding: 0 1rem; border-radius: var(--radio); background: var(--carta); color: var(--tinta); }
+.caso .sospechosos li { display: flex; justify-content: space-between; align-items: center; gap: .75rem; padding: .75rem 0; }
+.caso .sospechosos li + li { border-top: 1px solid var(--linea); }
+.caso .sospechosos strong, .caso .sospechosos span { display: block; }
+.caso .sospechosos span { font-size: .9375rem; line-height: 1.3; color: var(--tinta-suave); }
+.caso .sospechosos [data-marca="descarta"] strong { text-decoration: line-through; }
+.caso .sospechosos [data-marca="sospecha"] strong { color: var(--mal); }
+.caso select { flex: none; min-height: 2.75rem; padding: .25rem .5rem; font: inherit; font-size: 1rem; border: 2px solid var(--linea); border-radius: 10px; background: #fff; color: var(--tinta); }
+.caso .sospechosos :focus-visible { outline-color: var(--tinta); }
+.caso .pista { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 3.25rem; padding: .625rem 1rem; text-align: left; font-weight: 600; border: 0; border-radius: var(--radio); background: var(--carta); color: var(--tinta); }
+.caso .pista small { font-size: .9375rem; font-weight: 400; color: var(--tinta-suave); }
+.caso .pista.vista { background: var(--pano-oscuro); color: var(--claro); }
+.caso .pista.vista small { color: var(--claro-suave); }
+.caso textarea { width: 100%; padding: .75rem .875rem; font: inherit; border: 0; border-radius: var(--radio); background: var(--carta); color: var(--tinta); resize: vertical; }

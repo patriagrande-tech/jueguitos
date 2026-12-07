@@ -13,6 +13,15 @@ export function h(etiqueta, props = {}, ...hijos) {
   return el;
 }
 
+// Cambia la pantalla del juego y lleva el foco al título nuevo (lectores de pantalla).
+export function mostrarEn(raiz, ...elementos) {
+  raiz.replaceChildren(...elementos.flat().filter(Boolean));
+  window.scrollTo(0, 0);
+  const titulo = raiz.querySelector('[data-foco]');
+  titulo?.setAttribute('tabindex', '-1');
+  titulo?.focus({ preventScroll: true });
+}
+
 // Guardado en el navegador. Si está bloqueado, el juego anda igual sin recordar.
 export function leer(clave, porDefecto) {
   try { return JSON.parse(localStorage.getItem(`jueguitos.${clave}`)) ?? porDefecto; }

@@ -1,0 +1,49 @@
+{
+  "intro": [
+    "Bodega Arrieta, Mendoza. Aurelio Arrieta cumplía 78 años y había prometido un anuncio importante para después del brindis.",
+    "A las 21:00 se abrió una botella delante de todos. Aurelio probó primero, como siempre, y después bebieron los demás. Unos minutos más tarde se desplomó. Nadie más se sintió mal.",
+    "Fue veneno. A la familia y a los invitados solo se les dijo que Aurelio murió envenenado. Los detalles los conocen únicamente la forense y ustedes."
+  ],
+  "sospechosos": [
+    { "id": "amparo", "nombre": "Amparo Luque", "quien": "Escribana y amiga de Aurelio" },
+    { "id": "fabian", "nombre": "Fabián Sosa", "quien": "Enólogo de la bodega" },
+    { "id": "julia", "nombre": "Julia Arrieta", "quien": "Hija, gerenta de la bodega" },
+    { "id": "nora", "nombre": "Nora Vidal", "quien": "Segunda esposa de Aurelio" },
+    { "id": "ramiro", "nombre": "Ramiro Arrieta", "quien": "Hijo menor" }
+  ],
+  "pistas": [
+    { "id": "comedor", "nombre": "El comedor", "tipo": "lugar", "texto": ["Seis copas servidas de la misma botella. La comida no se llegó a tocar.", "En el lugar de Aurelio, además de la copa, hay un catavinos de plata: una tacita baja, con cadena. Era su ritual. Probaba ahí el primer sorbo y nadie más lo usaba.", "Mandan todo a analizar."] },
+    { "id": "forense", "nombre": "La forense", "tipo": "persona", "requiere": ["comedor"], "texto": ["«La botella está limpia. Las copas también, incluida la de él. El veneno estaba seco en el fondo del catavinos y se disolvió con el vino.»", "«Es un producto que se usa contra las plagas en las viñas. Cualquiera de la zona lo consigue. Y no hubiera resistido un lavado.»"] },
+    { "id": "delia", "nombre": "Delia, el ama de llaves", "tipo": "persona", "texto": ["«A las 19:30 lavé y lustré la plata, con el catavinos incluido, y lo guardé en la vitrina del escritorio. Después no salí más de la cocina, con la cocinera.»", "«A las 20:55 don Aurelio lo sacó él mismo y se lo colgó al cuello. Estaba serio. Me dijo: “Esta noche se termina una mentira, Delia”.»"] },
+    { "id": "escritorio", "nombre": "El escritorio de Aurelio", "tipo": "lugar", "texto": ["La vitrina tiene llave, pero la llave está puesta. La habitación da al jardín y queda frente al baño del pasillo.", "En la agenda de Aurelio, el lunes: «Registro de la Propiedad. Pedir todo lo del lote 14». El jueves: «Hablar con el abogado». Hoy: «Decirlo delante de todos».", "En un cajón hay una carpeta que dice «Lote 14»."] },
+    { "id": "lote", "nombre": "La carpeta «Lote 14»", "tipo": "lugar", "requiere": ["escritorio"], "texto": ["Una escritura de hace seis años dice que Aurelio vendió el lote 14, el mejor de la finca, a una sociedad desconocida. Al lado de la firma, Aurelio escribió en rojo: «Yo nunca firmé esto».", "Debajo está la copia de una carta a su abogado: «El testamento queda como está, no pienso tocarlo. Lo que quiero es saber quién certificó esa firma y hacer la denuncia».", "La hoja con el sello de la certificación fue arrancada."] },
+    { "id": "julia", "nombre": "Julia Arrieta", "tipo": "persona", "texto": ["«Quería vender la bodega y papá no. Discutimos todo el mes, no lo voy a negar.»", "«Desde las 19:15 estuve en mi oficina, en una videollamada con los compradores de Chile. Salí cuando ya me llamaban a la mesa.»"] },
+    { "id": "llamada", "nombre": "La videollamada", "tipo": "lugar", "requiere": ["julia"], "texto": ["Está grabada. Julia aparece en cámara, sin cortes, de 19:15 a 20:52.", "En el último minuto se oye a la cocinera que la viene a buscar. Las dos fueron juntas hasta el comedor."] },
+    { "id": "ramiro", "nombre": "Ramiro Arrieta", "tipo": "persona", "texto": ["«Estuve durmiendo la siesta en la casa de huéspedes. Me quedé dormido y llegué justo para el brindis.»", "Le tiemblan las manos. Delia comenta por lo bajo que le debe plata a medio Mendoza y que la cama de huéspedes está sin deshacer."] },
+    { "id": "auto", "nombre": "El auto de Ramiro", "tipo": "lugar", "requiere": ["ramiro"], "texto": ["En la guantera hay fichas de casino. En el piso, un tique de estacionamiento del casino, en la ciudad: entrada 17:10, salida 20:14. La cámara de la cochera lo muestra al volante.", "De ahí a la bodega hay cuarenta minutos de ruta, sin atajos. Las cámaras de la entrada lo ven llegar a las 20:57 y correr directo al comedor."] },
+    { "id": "nora", "nombre": "Nora Vidal", "tipo": "persona", "texto": ["«Estuve en la cocina con Delia hasta las 20:00, cuando llegó Amparo. Nos sentamos en la galería a esperar la cena.»", "«En un momento Amparo fue al baño y yo aproveché para llamar a mi hermana. Después volvió y no nos separamos más hasta el brindis.»", "«¿El testamento? Aurelio nunca me habló de cambiarlo.»"] },
+    { "id": "fabian", "nombre": "Fabián Sosa", "tipo": "persona", "texto": ["«Aurelio me iba a reemplazar en la próxima cosecha. Estaba enojado, sí.»", "«Pero tuve una visita guiada desde las 19:20. Terminé, agarré la botella y fui al comedor. La abrí delante de todos.»"] },
+    { "id": "visita", "nombre": "La visita guiada", "tipo": "lugar", "requiere": ["fabian"], "texto": ["Doce turistas, de 19:20 a 20:50, en la cava que está a diez minutos a pie de la casa. Hay fotos con hora de todo el recorrido y Fabián está en todas.", "Dos turistas lo acompañaron charlando hasta la puerta del comedor."] },
+    { "id": "amparo", "nombre": "Amparo Luque", "tipo": "persona", "texto": ["«Treinta años de amistad. Le llevé todos los papeles de la bodega.»", "«Aurelio me había citado para cambiar el testamento. Iba a dejar a alguien afuera, no me dijo a quién. Yo que ustedes miraría a la familia.»", "«Llegué a las 20:00 y estuve en la galería con Nora. Apenas me levanté para ir al baño de ahí mismo. Pensar que esa tacita de plata se la regalé yo, para los setenta. Nunca me lo voy a perdonar.»"] },
+    { "id": "galeria", "nombre": "La galería", "tipo": "lugar", "requiere": ["nora", "amparo"], "texto": ["Dos sillones, dos vasos de limonada y una vista larga al jardín.", "El baño de la galería está cerrado con candado. Un cartel del plomero, con fecha de ayer, dice: «Sin agua. Usar el del pasillo»."] },
+    { "id": "hugo", "nombre": "Hugo, el jardinero", "tipo": "persona", "texto": ["«El riego arranca solo a las 20:20 y me quedo mirando que funcione. La señora Nora estaba en la galería, hablando por teléfono. La tuve a la vista hasta las 20:35.»", "«Estaba sola. La otra señora volvió al rato. Ah, y mientras tanto se prendió la luz del escritorio, un par de minutos. Pensé que era don Aurelio, pero después lo vi venir caminando desde las viñas.»"] }
+  ],
+  "ayudas": [
+    "Todos tomaron de la misma botella. Fíjense qué usó Aurelio que no usó nadie más, y cuándo se lavó por última vez.",
+    "Alguien habla de un detalle que no le contaron. Relean las declaraciones pensando en qué sabía cada persona."
+  ],
+  "preguntas": [
+    { "texto": "¿Quién envenenó a Aurelio?", "opciones": ["Amparo Luque", "Fabián Sosa", "Julia Arrieta", "Nora Vidal", "Ramiro Arrieta"] },
+    { "texto": "¿Dónde estaba el veneno?", "opciones": ["En el catavinos", "En la botella", "En la comida", "En la copa de Aurelio"] },
+    { "texto": "¿Cuándo lo pusieron?", "opciones": ["Entre las 19:30 y las 20:55", "Antes de las 19:30", "Durante el brindis"] },
+    { "texto": "¿Por qué?", "opciones": ["Para tapar una escritura falsa", "Para cobrar la herencia", "Para poder vender la bodega", "Por un despido"] }
+  ],
+  "solucion": [
+    "Fue Amparo. Seis años atrás certificó una firma falsa y se quedó con el lote 14 a través de una sociedad. Aurelio lo había descubierto y esa noche iba a decirlo delante de todos.",
+    "La botella y las copas estaban limpias. El veneno estaba en el catavinos, que solo usaba Aurelio. Delia lo lavó a las 19:30 y él lo sacó de la vitrina a las 20:55: lo pusieron en el medio.",
+    "Hugo vio luz en el escritorio poco después de las 20:20. A esa hora Julia estaba en cámara, Fabián con los turistas, Ramiro en la ruta y Nora a la vista, hablando por teléfono. La única que se había levantado era Amparo.",
+    "Dijo que fue al baño de la galería, pero estaba cerrado con candado. El otro baño queda justo enfrente del escritorio.",
+    "También mintió con el testamento, para que sospecharan de la familia: la carta al abogado dice que Aurelio no pensaba tocarlo.",
+    "Y se delató sola. Nadie le había contado cómo llegó el veneno, pero dijo que nunca se iba a perdonar haberle regalado «esa tacita de plata»."
+  ]
+}

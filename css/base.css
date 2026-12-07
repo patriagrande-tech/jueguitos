@@ -60,3 +60,34 @@ button { cursor: pointer; touch-action: manipulation; }
 @media (prefers-reduced-motion: no-preference) {
   .boton, .juego { transition: transform .12s, background-color .12s, box-shadow .12s; }
 }
+
+/* Piezas compartidas por los juegos */
+.pantalla { display: flex; flex-direction: column; gap: 1.25rem; flex: 1; }
+.pantalla form { display: grid; gap: 1.5rem; }
+.pantalla fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: .625rem; }
+.pantalla legend { padding: 0; margin-bottom: .625rem; font-weight: 800; }
+.pantalla .fichas { display: flex; flex-wrap: wrap; gap: .5rem; }
+.pantalla .ficha { position: relative; }
+.pantalla .ficha input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pantalla .ficha span {
+  display: flex; align-items: center; min-height: 2.75rem; padding: .375rem 1rem;
+  border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
+}
+.pantalla .ficha input:checked + span { background: var(--claro); color: var(--tinta); font-weight: 600; }
+.pantalla .ficha input:focus-visible + span { outline: 3px solid var(--ficha); outline-offset: 3px; }
+.pantalla .tanteador { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .5rem; }
+.pantalla .tanteador li {
+  display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; min-width: 0;
+  padding: .5rem .875rem; border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
+}
+.pantalla .tanteador li.activo { background: var(--ficha); color: var(--tinta); }
+.pantalla .tanteador .quien { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pantalla .tanteador b { font-size: 1.375rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pantalla .acciones { display: grid; gap: .75rem; }
+.pantalla input:not([type]) {
+  min-width: 0; min-height: 3rem; padding: .5rem .875rem; border: 0;
+  border-radius: var(--radio); background: var(--carta); color: var(--tinta);
+}
+.pantalla input::placeholder { color: var(--tinta-suave); opacity: 1; }
+.pantalla summary { min-height: 2.75rem; display: list-item; padding: .5rem 0; cursor: pointer; font-weight: 600; }
+.pantalla details ul { margin: 0; padding-left: 1.25rem; display: grid; gap: .5rem; }

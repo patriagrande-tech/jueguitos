@@ -8,4 +8,18 @@ export const JUEGOS = [
     imagen: 'iconos/icono.svg',
     cargar: () => import('./trivia/trivia.js'),
   },
+  {
+    id: 'misiones',
+    nombre: 'Misiones secretas',
+    descripcion: 'De a dos y para todo el día. Cumplí las tuyas sin que te descubran.',
+    imagen: 'iconos/misiones.svg',
+    cargar: () => import('./misiones/misiones.js'),
+  },
+  {
+    id: 'caso',
+    nombre: 'Caso policial',
+    descripcion: 'Investiguen en equipo, crucen coartadas y acusen.',
+    imagen: 'iconos/caso.svg',
+    cargar: () => import('./caso/caso.js'),
+  },
 ];

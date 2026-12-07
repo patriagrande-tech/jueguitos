@@ -1,0 +1,11 @@
+.misiones .mision { display: grid; gap: .75rem; padding: 1.125rem; border-radius: var(--radio); background: var(--carta); color: var(--tinta); box-shadow: 0 5px 0 var(--pano-oscuro); }
+.misiones .mision p { font-size: 1.1875rem; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere; }
+.misiones .mision small { font-size: 1rem; color: var(--tinta-suave); }
+.misiones .mision .pie { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; }
+.misiones .mision .enlace { color: var(--tinta); align-self: center; }
+.misiones .mision :focus-visible { outline-color: var(--tinta); }
+.misiones .historial { display: grid; gap: .625rem; }
+.misiones .historial ul { list-style: none; margin: 0; padding: 0; }
+.misiones .historial li { padding: .625rem 0; border-top: 1px solid var(--claro-suave); overflow-wrap: anywhere; }
+.misiones .historial li strong { display: block; }
+.misiones h3 { margin: 0; font-size: 1.0625rem; }
