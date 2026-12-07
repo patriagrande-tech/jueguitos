@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿Cómo se llama la escuela de magia de Harry Potter?","opciones":["Hogwarts","Narnia","Rivendel","Hogsmeade"],"dato":"Hogsmeade es el pueblo que está al lado."},
+  {"nivel":1,"pregunta":"¿Qué banda compuso \"Bohemian Rhapsody\"?","opciones":["Queen","The Beatles","The Rolling Stones","Led Zeppelin"]},
+  {"nivel":1,"pregunta":"¿De qué ciudad eran los Beatles?","opciones":["Liverpool","Londres","Mánchester","Birmingham"]},
+  {"nivel":1,"pregunta":"¿En qué ciudad viven los Simpson?","opciones":["Springfield","Shelbyville","Quahog","South Park"]},
+  {"nivel":1,"pregunta":"¿A quién llamaban \"el Rey del Pop\"?","opciones":["Michael Jackson","Elvis Presley","Prince","Freddie Mercury"]},
+  {"nivel":1,"pregunta":"¿Cómo se llama el vaquero de \"Toy Story\"?","opciones":["Woody","Buzz","Andy","Rex"]},
+  {"nivel":1,"pregunta":"¿Quién era el cantante de Soda Stereo?","opciones":["Gustavo Cerati","Charly García","Fito Páez","Andrés Calamaro"]},
+  {"nivel":2,"pregunta":"¿Quién dirigió \"Titanic\" (1997)?","opciones":["James Cameron","Steven Spielberg","Ridley Scott","Martin Scorsese"]},
+  {"nivel":2,"pregunta":"¿Quién dirigió \"El secreto de sus ojos\" (2009)?","opciones":["Juan José Campanella","Damián Szifron","Pablo Trapero","Fabián Bielinsky"]},
+  {"nivel":2,"pregunta":"¿Cómo se llama el café donde se juntan en \"Friends\"?","opciones":["Central Perk","Monk's Café","MacLaren's","Café Nervosa"]},
+  {"nivel":2,"pregunta":"¿De qué daba clases Walter White en \"Breaking Bad\"?","opciones":["Química","Física","Matemática","Biología"]},
+  {"nivel":2,"pregunta":"¿Qué banda grabó \"The Dark Side of the Moon\"?","opciones":["Pink Floyd","Genesis","The Who","Deep Purple"]},
+  {"nivel":2,"pregunta":"¿Quién compuso la música del tango \"Por una cabeza\"?","opciones":["Carlos Gardel","Astor Piazzolla","Aníbal Troilo","Enrique Santos Discépolo"],"dato":"La letra es de Alfredo Le Pera."},
+  {"nivel":2,"pregunta":"¿Cuál fue la primera película argentina en ganar un Oscar?","opciones":["La historia oficial","El secreto de sus ojos","Nueve reinas","Camila"],"dato":"Fue en la ceremonia de 1986."},
+  {"nivel":3,"pregunta":"¿Quién dirigió \"Nueve reinas\"?","opciones":["Fabián Bielinsky","Juan José Campanella","Damián Szifron","Adrián Caetano"]},
+  {"nivel":3,"pregunta":"¿Cuál fue la primera película animada nominada al Oscar a mejor película?","opciones":["La bella y la bestia","El rey león","Up","Blancanieves"]},
+  {"nivel":3,"pregunta":"¿Quién dirigió \"Psicosis\" (1960)?","opciones":["Alfred Hitchcock","Orson Welles","Stanley Kubrick","Billy Wilder"]},
+  {"nivel":3,"pregunta":"¿Quién compuso \"Adiós Nonino\"?","opciones":["Astor Piazzolla","Osvaldo Pugliese","Aníbal Troilo","Horacio Salgán"],"dato":"La escribió en 1959, tras la muerte de su padre."},
+  {"nivel":3,"pregunta":"¿Qué instrumento tocaba Charlie Parker?","opciones":["Saxofón","Trompeta","Piano","Contrabajo"]},
+  {"nivel":3,"pregunta":"¿Quién dirigió \"El viaje de Chihiro\"?","opciones":["Hayao Miyazaki","Isao Takahata","Katsuhiro Otomo","Satoshi Kon"]},
+  {"nivel":3,"pregunta":"¿Con qué disco debutó Sui Generis en 1972?","opciones":["Vida","Confesiones de invierno","Artaud","Películas"]}
+]

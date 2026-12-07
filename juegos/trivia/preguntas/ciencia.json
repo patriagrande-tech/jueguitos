@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿Cuál es el planeta más cercano al Sol?","opciones":["Mercurio","Venus","Marte","La Tierra"]},
+  {"nivel":1,"pregunta":"¿Qué gas toman las plantas del aire para hacer la fotosíntesis?","opciones":["Dióxido de carbono","Nitrógeno","Helio","Hidrógeno"]},
+  {"nivel":1,"pregunta":"¿Cuántas patas tiene una araña?","opciones":["8","6","10","12"],"dato":"Por eso no es un insecto: los insectos tienen 6."},
+  {"nivel":1,"pregunta":"¿Cuál es el animal más grande del mundo?","opciones":["La ballena azul","El elefante africano","El tiburón ballena","El calamar gigante"]},
+  {"nivel":1,"pregunta":"¿A qué planeta le dicen \"el planeta rojo\"?","opciones":["Marte","Júpiter","Venus","Saturno"],"dato":"El color viene del óxido de hierro de su superficie."},
+  {"nivel":1,"pregunta":"¿A cuántos grados Celsius hierve el agua al nivel del mar?","opciones":["100","90","120","80"]},
+  {"nivel":1,"pregunta":"¿Cuál es el animal terrestre más rápido en distancias cortas?","opciones":["El guepardo","El león","El caballo","El avestruz"]},
+  {"nivel":2,"pregunta":"¿Qué elemento químico tiene el símbolo Au?","opciones":["Oro","Plata","Aluminio","Argón"],"dato":"Viene del latín \"aurum\"."},
+  {"nivel":2,"pregunta":"¿Cuántos huesos tiene normalmente una persona adulta?","opciones":["206","186","256","312"],"dato":"Al nacer tenemos más: varios se fusionan al crecer."},
+  {"nivel":2,"pregunta":"¿Cuántos corazones tiene un pulpo?","opciones":["3","1","2","8"]},
+  {"nivel":2,"pregunta":"¿Quién escribió \"El origen de las especies\"?","opciones":["Charles Darwin","Gregor Mendel","Jean-Baptiste Lamarck","Carlos Linneo"]},
+  {"nivel":2,"pregunta":"¿Cuál es el gas más abundante en la atmósfera terrestre?","opciones":["Nitrógeno","Oxígeno","Dióxido de carbono","Argón"],"dato":"Es alrededor del 78% del aire."},
+  {"nivel":2,"pregunta":"¿Cuál es el hueso más largo del cuerpo humano?","opciones":["El fémur","La tibia","El húmero","El peroné"]},
+  {"nivel":2,"pregunta":"¿Cuánto tarda la luz del Sol en llegar a la Tierra?","opciones":["Unos 8 minutos","Unos 8 segundos","Unas 8 horas","Unos 8 días"]},
+  {"nivel":3,"pregunta":"¿Qué metal es líquido a 20 grados?","opciones":["Mercurio","Plomo","Estaño","Sodio"]},
+  {"nivel":3,"pregunta":"¿Qué elemento químico tiene el símbolo W?","opciones":["Wolframio","Vanadio","Uranio","Bismuto"],"dato":"También se lo conoce como tungsteno."},
+  {"nivel":3,"pregunta":"¿Qué argentino ganó el Nobel de Química en 1970?","opciones":["Luis Federico Leloir","Bernardo Houssay","César Milstein","René Favaloro"]},
+  {"nivel":3,"pregunta":"¿Qué órgano produce la insulina?","opciones":["El páncreas","El hígado","El bazo","El riñón"]},
+  {"nivel":3,"pregunta":"¿Cuál de estos mamíferos pone huevos?","opciones":["El equidna","El koala","El wombat","El perezoso"],"dato":"El otro que lo hace es el ornitorrinco."},
+  {"nivel":3,"pregunta":"¿Qué magnitud se mide en ohms?","opciones":["Resistencia eléctrica","Potencia","Tensión eléctrica","Frecuencia"]},
+  {"nivel":3,"pregunta":"¿Qué planeta tarda más en girar sobre su eje que en dar la vuelta al Sol?","opciones":["Venus","Júpiter","Marte","Neptuno"],"dato":"Gira en 243 días terrestres y completa su órbita en 225."}
+]

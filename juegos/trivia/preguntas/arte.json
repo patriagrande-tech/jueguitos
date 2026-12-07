@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿Quién pintó la Mona Lisa?","opciones":["Leonardo da Vinci","Miguel Ángel","Rafael","Sandro Botticelli"]},
+  {"nivel":1,"pregunta":"¿Quién escribió \"Don Quijote de la Mancha\"?","opciones":["Miguel de Cervantes","Lope de Vega","Francisco de Quevedo","Federico García Lorca"]},
+  {"nivel":1,"pregunta":"¿Quién escribió \"Romeo y Julieta\"?","opciones":["William Shakespeare","Charles Dickens","Oscar Wilde","Molière"]},
+  {"nivel":1,"pregunta":"¿Quién escribió el \"Martín Fierro\"?","opciones":["José Hernández","Esteban Echeverría","Ricardo Güiraldes","Leopoldo Lugones"]},
+  {"nivel":1,"pregunta":"¿Quién creó a Mafalda?","opciones":["Quino","Fontanarrosa","Caloi","Maitena"]},
+  {"nivel":1,"pregunta":"¿Qué pintor es famoso por haberse cortado una oreja?","opciones":["Vincent van Gogh","Claude Monet","Paul Cézanne","Édouard Manet"]},
+  {"nivel":1,"pregunta":"¿Quién escribió \"El Principito\"?","opciones":["Antoine de Saint-Exupéry","Julio Verne","Victor Hugo","Lewis Carroll"],"dato":"Además de escritor era aviador, como el narrador."},
+  {"nivel":2,"pregunta":"¿Quién escribió \"Rayuela\"?","opciones":["Julio Cortázar","Jorge Luis Borges","Ernesto Sabato","Manuel Puig"]},
+  {"nivel":2,"pregunta":"¿En qué pueblo transcurre \"Cien años de soledad\"?","opciones":["Macondo","Comala","Santa María","Aracataca"],"dato":"Aracataca es el pueblo real donde nació García Márquez."},
+  {"nivel":2,"pregunta":"¿Quién pintó el \"Guernica\"?","opciones":["Pablo Picasso","Salvador Dalí","Joan Miró","Juan Gris"]},
+  {"nivel":2,"pregunta":"¿Quién pintó el techo de la Capilla Sixtina?","opciones":["Miguel Ángel","Leonardo da Vinci","Caravaggio","Tiziano"]},
+  {"nivel":2,"pregunta":"¿Quién escribió \"1984\"?","opciones":["George Orwell","Aldous Huxley","Ray Bradbury","Isaac Asimov"]},
+  {"nivel":2,"pregunta":"¿Quién escribió \"Frankenstein\"?","opciones":["Mary Shelley","Bram Stoker","Edgar Allan Poe","Jane Austen"],"dato":"La empezó a los 18 años."},
+  {"nivel":2,"pregunta":"¿Qué le pasa a Gregorio Samsa al comienzo de \"La metamorfosis\"?","opciones":["Despierta convertido en un insecto","Se vuelve invisible","Pierde la memoria","Lo acusan de un crimen"]},
+  {"nivel":3,"pregunta":"¿Quién pintó \"El jardín de las delicias\"?","opciones":["El Bosco","Pieter Brueghel","Alberto Durero","Francisco de Goya"]},
+  {"nivel":3,"pregunta":"¿Quién escribió \"Pedro Páramo\"?","opciones":["Juan Rulfo","Carlos Fuentes","Octavio Paz","Juan Carlos Onetti"]},
+  {"nivel":3,"pregunta":"¿Quién pintó \"Las meninas\"?","opciones":["Diego Velázquez","Francisco de Goya","El Greco","Bartolomé Murillo"],"dato":"El propio pintor aparece en el cuadro."},
+  {"nivel":3,"pregunta":"¿Quién ganó el primer Nobel de Literatura de América Latina?","opciones":["Gabriela Mistral","Pablo Neruda","Miguel Ángel Asturias","Gabriel García Márquez"],"dato":"Fue en 1945."},
+  {"nivel":3,"pregunta":"¿Quién escribió \"La invención de Morel\"?","opciones":["Adolfo Bioy Casares","Jorge Luis Borges","Ernesto Sabato","Silvina Ocampo"],"dato":"Borges escribió el prólogo."},
+  {"nivel":3,"pregunta":"¿Quién pintó los relojes derretidos de \"La persistencia de la memoria\"?","opciones":["Salvador Dalí","René Magritte","Joan Miró","Max Ernst"]},
+  {"nivel":3,"pregunta":"¿Qué arquitecto diseñó la Casa de la Cascada?","opciones":["Frank Lloyd Wright","Le Corbusier","Antoni Gaudí","Ludwig Mies van der Rohe"]}
+]

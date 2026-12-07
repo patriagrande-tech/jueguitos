@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿En qué año llegó Colón a América?","opciones":["1492","1453","1512","1588"]},
+  {"nivel":1,"pregunta":"¿Quién creó la bandera argentina?","opciones":["Manuel Belgrano","José de San Martín","Mariano Moreno","Domingo Sarmiento"]},
+  {"nivel":1,"pregunta":"¿Qué civilización construyó las pirámides de Guiza?","opciones":["La egipcia","La maya","La griega","La persa"]},
+  {"nivel":1,"pregunta":"¿En qué año se declaró la independencia argentina?","opciones":["1816","1810","1812","1853"],"dato":"Fue el 9 de julio, en San Miguel de Tucumán."},
+  {"nivel":1,"pregunta":"¿En qué ciudad cayó un famoso muro en 1989?","opciones":["Berlín","Viena","Varsovia","Praga"]},
+  {"nivel":1,"pregunta":"¿Qué barco se hundió en 1912 después de chocar con un iceberg?","opciones":["Titanic","Lusitania","Britannic","Andrea Doria"]},
+  {"nivel":1,"pregunta":"¿Quién comandó el cruce de los Andes en 1817?","opciones":["José de San Martín","Manuel Belgrano","Martín Miguel de Güemes","José Artigas"]},
+  {"nivel":2,"pregunta":"¿En qué año empezó la Revolución Francesa?","opciones":["1789","1776","1804","1815"]},
+  {"nivel":2,"pregunta":"¿Quién fue la primera persona en pisar la Luna?","opciones":["Neil Armstrong","Buzz Aldrin","Yuri Gagarin","Michael Collins"],"dato":"Aldrin bajó unos minutos después y Collins se quedó en órbita."},
+  {"nivel":2,"pregunta":"¿En qué año terminó la Segunda Guerra Mundial?","opciones":["1945","1939","1942","1948"]},
+  {"nivel":2,"pregunta":"¿Cuál era la capital del Imperio inca?","opciones":["Cusco","Tenochtitlan","Machu Picchu","Tiahuanaco"]},
+  {"nivel":2,"pregunta":"¿Quién fue la primera mujer en ejercer la presidencia argentina?","opciones":["Isabel Perón","Cristina Fernández","Eva Perón","Alicia Moreau"],"dato":"Asumió en 1974, tras la muerte de Juan Domingo Perón."},
+  {"nivel":2,"pregunta":"¿En qué isla nació Napoleón?","opciones":["Córcega","Cerdeña","Sicilia","Elba"],"dato":"A Elba lo mandaron al exilio en 1814."},
+  {"nivel":2,"pregunta":"¿En qué año votaron por primera vez las mujeres en una elección presidencial argentina?","opciones":["1951","1946","1958","1963"],"dato":"La ley de voto femenino se había sancionado en 1947."},
+  {"nivel":3,"pregunta":"¿En qué año se sancionó la Ley Sáenz Peña, del voto secreto y obligatorio?","opciones":["1912","1902","1916","1930"]},
+  {"nivel":3,"pregunta":"¿Quién fue el primer emperador romano?","opciones":["Augusto","Julio César","Nerón","Tiberio"],"dato":"Julio César fue dictador, pero nunca emperador."},
+  {"nivel":3,"pregunta":"¿En qué año tomaron Constantinopla los otomanos?","opciones":["1453","1204","1517","1389"]},
+  {"nivel":3,"pregunta":"¿Quién fue el primero en llevar el título de presidente en la Argentina?","opciones":["Bernardino Rivadavia","Justo José de Urquiza","Bartolomé Mitre","Cornelio Saavedra"],"dato":"Asumió en 1826. Urquiza fue el primero bajo la Constitución de 1853."},
+  {"nivel":3,"pregunta":"¿Qué tratado de 1919 selló la paz entre Alemania y los Aliados?","opciones":["Versalles","Tordesillas","Utrecht","Westfalia"]},
+  {"nivel":3,"pregunta":"¿Qué país reconoció el voto femenino a nivel nacional en 1893?","opciones":["Nueva Zelanda","Reino Unido","Finlandia","Estados Unidos"]},
+  {"nivel":3,"pregunta":"¿Cuántos años pasaron entre el inicio y el final de la Guerra de los Cien Años?","opciones":["116","100","99","87"],"dato":"Fue de 1337 a 1453, con varias treguas en el medio."}
+]

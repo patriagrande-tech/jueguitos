@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿Cuál es el océano más grande del mundo?","opciones":["Pacífico","Atlántico","Índico","Ártico"],"dato":"Ocupa cerca de un tercio de la superficie del planeta."},
+  {"nivel":1,"pregunta":"¿En qué país está Machu Picchu?","opciones":["Perú","Bolivia","Ecuador","México"]},
+  {"nivel":1,"pregunta":"¿Cuál es la capital de Uruguay?","opciones":["Montevideo","Punta del Este","Colonia del Sacramento","Salto"]},
+  {"nivel":1,"pregunta":"¿En qué provincia argentina están las Cataratas del Iguazú?","opciones":["Misiones","Corrientes","Formosa","Entre Ríos"]},
+  {"nivel":1,"pregunta":"¿En qué país está la Torre de Pisa?","opciones":["Italia","España","Grecia","Francia"]},
+  {"nivel":1,"pregunta":"¿Cuál es la montaña más alta del mundo sobre el nivel del mar?","opciones":["Everest","K2","Aconcagua","Kilimanjaro"]},
+  {"nivel":1,"pregunta":"¿Cuál es el país con mayor superficie del mundo?","opciones":["Rusia","Canadá","China","Estados Unidos"]},
+  {"nivel":2,"pregunta":"¿Cuál es la capital de Australia?","opciones":["Canberra","Sídney","Melbourne","Perth"],"dato":"Se construyó como capital para resolver la disputa entre Sídney y Melbourne."},
+  {"nivel":2,"pregunta":"¿Cuál es la capital de Canadá?","opciones":["Ottawa","Toronto","Montreal","Vancouver"]},
+  {"nivel":2,"pregunta":"¿Qué río pasa por Londres?","opciones":["Támesis","Sena","Danubio","Rin"]},
+  {"nivel":2,"pregunta":"¿Cuál es la montaña más alta de América?","opciones":["Aconcagua","Denali","Ojos del Salado","Chimborazo"],"dato":"Está en Mendoza y roza los 6.961 metros."},
+  {"nivel":2,"pregunta":"¿En qué país está la antigua ciudad de Petra?","opciones":["Jordania","Egipto","Turquía","Irán"]},
+  {"nivel":2,"pregunta":"¿Qué estrecho separa a España de Marruecos?","opciones":["Gibraltar","Bósforo","Magallanes","Ormuz"]},
+  {"nivel":2,"pregunta":"¿Cuál es la capital de Turquía?","opciones":["Ankara","Estambul","Esmirna","Antalya"]},
+  {"nivel":3,"pregunta":"¿Cuál es la capital de Kazajistán?","opciones":["Astaná","Almatý","Taskent","Biskek"],"dato":"Entre 2019 y 2022 se llamó Nursultán."},
+  {"nivel":3,"pregunta":"¿Cuál de estos países no tiene salida al mar?","opciones":["Laos","Vietnam","Camboya","Tailandia"]},
+  {"nivel":3,"pregunta":"¿Cuál es el lago más profundo del mundo?","opciones":["Baikal","Tanganica","Superior","Titicaca"],"dato":"Supera los 1.600 metros de profundidad."},
+  {"nivel":3,"pregunta":"¿Cuál es la capital de Burkina Faso?","opciones":["Uagadugú","Bamako","Niamey","Yamena"]},
+  {"nivel":3,"pregunta":"¿Qué país está completamente rodeado por Sudáfrica?","opciones":["Lesoto","Esuatini","Botsuana","Namibia"]},
+  {"nivel":3,"pregunta":"¿Cuál es el desierto más grande del mundo, contando los fríos?","opciones":["La Antártida","El Sahara","El Gobi","El desierto de Arabia"],"dato":"Un desierto se define por la falta de precipitaciones, no por el calor."},
+  {"nivel":3,"pregunta":"¿Qué país tiene como capital a Paramaribo?","opciones":["Surinam","Guyana","Belice","Trinidad y Tobago"],"dato":"Es un país sudamericano donde el idioma oficial es el neerlandés."}
+]

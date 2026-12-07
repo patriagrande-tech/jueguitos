@@ -1,0 +1,23 @@
+[
+  {"nivel":1,"pregunta":"¿Cuántos jugadores por equipo arrancan un partido de fútbol profesional?","opciones":["11","10","9","12"]},
+  {"nivel":1,"pregunta":"¿En qué país se jugó el Mundial de fútbol de 2022?","opciones":["Qatar","Rusia","Brasil","Sudáfrica"]},
+  {"nivel":1,"pregunta":"¿Qué deporte jugaba Manu Ginóbili?","opciones":["Básquet","Vóley","Rugby","Handball"]},
+  {"nivel":1,"pregunta":"¿Cada cuántos años se hacen los Juegos Olímpicos de verano?","opciones":["4","2","3","5"]},
+  {"nivel":1,"pregunta":"¿Qué deporte se juega en Roland Garros?","opciones":["Tenis","Golf","Rugby","Polo"]},
+  {"nivel":1,"pregunta":"¿Cómo se le dice a la selección argentina femenina de hockey?","opciones":["Las Leonas","Las Panteras","Las Gigantes","La Garra"],"dato":"Las Panteras son las de vóley, Las Gigantes las de básquet y La Garra las de handball."},
+  {"nivel":1,"pregunta":"¿Cuántos anillos tiene la bandera olímpica?","opciones":["5","4","6","7"]},
+  {"nivel":2,"pregunta":"¿En qué estadio hizo Maradona el gol de \"la mano de Dios\"?","opciones":["Azteca","Maracaná","Monumental","Wembley"]},
+  {"nivel":2,"pregunta":"¿Cuántos kilómetros tiene una maratón?","opciones":["42,195","40","45,5","38,75"]},
+  {"nivel":2,"pregunta":"¿Cuántos jugadores por equipo tiene el rugby tradicional?","opciones":["15","13","11","7"],"dato":"La versión de 7 jugadores es el seven."},
+  {"nivel":2,"pregunta":"¿Qué selección ganó el Mundial de fútbol de 2010?","opciones":["España","Países Bajos","Alemania","Italia"]},
+  {"nivel":2,"pregunta":"¿Cuántos títulos mundiales de Fórmula 1 ganó Juan Manuel Fangio?","opciones":["5","3","4","7"]},
+  {"nivel":2,"pregunta":"¿Quién corrió los 100 metros en 9,58 segundos en 2009?","opciones":["Usain Bolt","Yohan Blake","Tyson Gay","Carl Lewis"]},
+  {"nivel":2,"pregunta":"¿Sobre qué superficie se juega Wimbledon?","opciones":["Césped","Polvo de ladrillo","Cemento","Alfombra"]},
+  {"nivel":3,"pregunta":"¿Quién fue el goleador del Mundial 1978?","opciones":["Mario Kempes","Leopoldo Luque","Teófilo Cubillas","Rob Rensenbrink"],"dato":"Hizo 6 goles, dos de ellos en la final."},
+  {"nivel":3,"pregunta":"¿En qué ciudad fueron los primeros Juegos Olímpicos modernos, en 1896?","opciones":["Atenas","París","Londres","Olimpia"]},
+  {"nivel":3,"pregunta":"¿Cuántos goles hizo Just Fontaine en el Mundial de 1958?","opciones":["13","9","11","16"]},
+  {"nivel":3,"pregunta":"¿A quién le ganó la Argentina la final olímpica de básquet de 2004?","opciones":["Italia","Estados Unidos","Lituania","España"],"dato":"A Estados Unidos le había ganado en la semifinal."},
+  {"nivel":3,"pregunta":"¿En qué año ganó Guillermo Vilas Roland Garros?","opciones":["1977","1974","1979","1982"]},
+  {"nivel":3,"pregunta":"¿Qué gimnasta logró el primer 10 perfecto en unos Juegos Olímpicos?","opciones":["Nadia Comaneci","Olga Korbut","Larisa Latynina","Věra Čáslavská"],"dato":"Fue en Montreal 1976, a los 14 años."},
+  {"nivel":3,"pregunta":"¿Cuál es el puntaje máximo posible en una línea de bowling?","opciones":["300","200","250","500"],"dato":"Se logra con 12 strikes seguidos."}
+]

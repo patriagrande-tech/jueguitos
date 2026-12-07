@@ -1,0 +1,70 @@
+.trivia { display: flex; flex-direction: column; gap: 1.25rem; flex: 1; }
+.trivia form { display: grid; gap: 1.5rem; }
+.trivia fieldset { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: .625rem; }
+.trivia legend { padding: 0; margin-bottom: .625rem; font-weight: 800; }
+
+.trivia .nombres { display: grid; gap: .5rem; }
+.trivia .nombre { display: flex; gap: .5rem; }
+.trivia .nombre input {
+  flex: 1; min-width: 0; min-height: 3rem; padding: .5rem .875rem; border: 0;
+  border-radius: var(--radio); background: var(--carta); color: var(--tinta);
+}
+.trivia .nombre input::placeholder { color: var(--tinta-suave); opacity: 1; }
+.trivia .quitar { width: 3rem; border: 0; border-radius: var(--radio); background: var(--pano-oscuro); font-size: 1.25rem; }
+
+.trivia .fichas { display: flex; flex-wrap: wrap; gap: .5rem; }
+.trivia .ficha { position: relative; }
+.trivia .ficha input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.trivia .ficha span {
+  display: flex; align-items: center; min-height: 2.75rem; padding: .375rem 1rem;
+  border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
+}
+.trivia .ficha input:checked + span { background: var(--claro); color: var(--tinta); font-weight: 600; }
+.trivia .ficha input:focus-visible + span { outline: 3px solid var(--ficha); outline-offset: 3px; }
+.trivia .aviso { color: var(--ficha); font-weight: 600; }
+.trivia .aviso:empty { display: none; }
+
+.trivia .barra { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.trivia .tanteador { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: .5rem; }
+.trivia .tanteador li {
+  display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; min-width: 0;
+  padding: .5rem .875rem; border-radius: var(--radio); background: var(--pano-oscuro); color: var(--claro-suave);
+}
+.trivia .tanteador li.activo { background: var(--ficha); color: var(--tinta); }
+.trivia .tanteador .quien { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trivia .tanteador b { font-size: 1.375rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+.trivia .niveles { display: grid; gap: .75rem; }
+.trivia .nivel {
+  display: flex; justify-content: space-between; align-items: center; min-height: 4.5rem; padding: .75rem 1.25rem;
+  border: 0; border-radius: var(--radio); background: var(--carta); color: var(--tinta);
+  font-size: 1.375rem; font-weight: 800; box-shadow: 0 5px 0 var(--pano-oscuro);
+}
+.trivia .nivel:hover { background: var(--claro); }
+.trivia .nivel small { font-size: 1rem; font-weight: 600; color: var(--tinta-suave); }
+
+.trivia .carta { border-radius: var(--radio); overflow: hidden; background: var(--carta); color: var(--tinta); box-shadow: 0 6px 0 var(--pano-oscuro); }
+.trivia .tema { display: flex; justify-content: space-between; gap: 1rem; padding: .625rem 1.125rem; color: #fff; font-weight: 600; }
+.trivia .cuerpo { padding: 1.25rem 1.125rem; display: grid; gap: 1.125rem; }
+.trivia .opciones { display: grid; gap: .625rem; }
+.trivia .opcion {
+  display: flex; justify-content: space-between; align-items: center; gap: .75rem; width: 100%; min-height: 3.25rem;
+  padding: .625rem 1rem; text-align: left; border: 2px solid var(--linea); border-radius: 10px; background: #fff; color: var(--tinta);
+}
+.trivia .opcion:not(:disabled):hover { border-color: var(--tinta); }
+.trivia .carta :focus-visible { outline-color: var(--tinta); }
+.trivia .opcion:disabled { cursor: default; color: var(--tinta-suave); }
+.trivia .opcion.bien:disabled { background: var(--bien); border-color: var(--bien); color: #fff; font-weight: 600; }
+.trivia .opcion.mal:disabled { border-color: var(--mal); color: var(--mal); }
+
+.trivia .reloj { height: .5rem; background: var(--linea); }
+.trivia .reloj div { height: 100%; background: var(--tinta); transform-origin: left; }
+.trivia .reloj.apura div { background: var(--mal); }
+
+.trivia .podio { list-style: none; margin: 0; padding: 0 1.125rem; border-radius: var(--radio); background: var(--carta); color: var(--tinta); }
+.trivia .podio li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; padding: .875rem 0; }
+.trivia .podio li + li { border-top: 1px solid var(--linea); }
+.trivia .podio strong { overflow-wrap: anywhere; }
+.trivia .podio small { grid-column: 1; color: var(--tinta-suave); }
+.trivia .podio b { grid-column: 2; grid-row: 1 / span 2; font-size: 2rem; font-weight: 800; }
+.trivia .acciones { display: grid; gap: .75rem; }
